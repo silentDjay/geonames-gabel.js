@@ -57,7 +57,7 @@ describe('Geonames API', () => {
 
   })
 
-  it(' should return the geocode addresses', () => {
+  it('should return the geocode addresses', () => {
     geonames
       .geoCodeAddress({ q: 'Museumplein 6 amsterdam' })
       .then(resp => {

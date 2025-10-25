@@ -134,7 +134,7 @@ Feel free to contribute; any help is really appreciated :)
 run with:
 
 ```sh
-yarn build-dev (dev bundle)
+yarn build:dev (dev bundle)
 yarn build (prod bundle)
 yarn build:all (both - for packaging)
 USERNAME=myusername yarn test (unit testing)

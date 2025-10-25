@@ -7,15 +7,15 @@ export interface GeonamesConfig {
     username: string | null;
     token: string | null;
 }
-export declare type GeonamesOptions = Partial<GeonamesConfig>;
-declare type GeonamesApiTypes = {
+export type GeonamesOptions = Partial<GeonamesConfig>;
+type GeonamesApiTypes = {
     [k in typeof geoNamesAPI[number]]: (...args: any) => Promise<any>;
 };
-declare type GeonamesBasic = {
+type GeonamesBasic = {
     readonly uri: string;
     readonly version: string;
     options: GeonamesOptions;
     config: GeonamesConfig;
 };
-export declare type GeonamesInstance = GeonamesBasic & GeonamesApiTypes;
+export type GeonamesInstance = GeonamesBasic & GeonamesApiTypes;
 export {};
